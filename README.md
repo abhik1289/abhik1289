@@ -94,20 +94,6 @@ Platform for students to **request and manage academic section swaps**.
 - Section analytics
 - Real-time swap tracking
 
----
-
-### 💰 Smart Budget Tracker
-Advanced finance tracker with analytics and smart insights.
-
-**Tech Stack:** Node.js, Prisma, MongoDB, WebSocket  
-
-**Features**
-- Expense analytics
-- Recurring transactions
-- Goal tracking
-- Smart insights
-
----
 
 # 📊 GitHub Analytics
 
@@ -142,9 +128,6 @@ Feel free to **connect or collaborate** 🚀
 
 ---
 
-# 👀 Profile Views
-
-![Visitor Count](https://visitcount.itsvg.in/api?id=abhik1289&icon=5&color=6)
 
 ---
 
