@@ -94,25 +94,6 @@ Platform for students to **request and manage academic section swaps**.
 - Section analytics
 - Real-time swap tracking
 
-
-# 📊 GitHub Analytics
-
-![Abhik's GitHub stats](https://github-readme-stats.vercel.app/api?username=abhik1289&show_icons=true&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=abhik1289&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abhik1289&layout=compact&theme=tokyonight&hide_border=true)
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=abhik1289&theme=tokyo-night)
-
----
-
-# 🏆 GitHub Achievements
-
-![trophy](https://github-profile-trophy.vercel.app/?username=abhik1289&theme=tokyonight&no-frame=true&margin-w=10)
-
----
-
 # 🌍 Open Source & Collaboration
 
 I enjoy collaborating on projects that improve **developer productivity and learning**.
